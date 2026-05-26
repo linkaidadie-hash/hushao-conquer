@@ -1,0 +1,183 @@
+{
+  "boss_combinations": [
+    {
+      "id": "shaokao_jingong",
+      "name": "烧烤进攻",
+      "description": "天玑寒江雪带着烧烤小弟发起进攻",
+      "base_boss": "tianji_hanjiangxue",
+      "support_units": [
+        {"id": "tianji_xi", "count": 2, "level_range": [2, 4]},
+        {"id": "tianji_huoren", "count": 1, "level_range": [3, 5]}
+      ],
+      "special_mechanics": {
+        "phase_50": "寒江雪召唤烧烤小弟",
+        "phase_30": "全体进入烧烤狂热，攻速+30%",
+        "rage_skill": "第6回合《全场AA》，全体金币-58"
+      },
+      "difficulty": 3,
+      "recommended_chars": ["hong_gong", "lin_kai"],
+      "reward_multiplier": 1.2
+    },
+    {
+      "id": "fanzhuo_weiji",
+      "name": "饭桌危机",
+      "description": "战氏家族全员出动，饭票系统全面激活",
+      "base_boss": "zhan_fengyun",
+      "support_units": [
+        {"id": "zhan_feifei", "count": 1, "level_range": [4, 6]},
+        {"id": "fanzhuo_hufa", "count": 1, "level_range": [3, 5]},
+        {"id": "zhan_accountant", "count": 1, "level_range": [3, 5]}
+      ],
+      "special_mechanics": {
+        "phase_50": "战风云进入饭局渐入佳境，回血+10%",
+        "phase_30": "战风云获得饭桌统治状态，攻击+30%",
+        "rage_skill": "第7回合《饭桌清算》，每张饭票80点伤害"
+      },
+      "difficulty": 4,
+      "recommended_chars": ["lin_lord", "cao_prime"],
+      "reward_multiplier": 1.3
+    },
+    {
+      "id": "baodian_jingong",
+      "name": "报点进攻",
+      "description": "战菲菲带路，内鬼全面行动",
+      "base_boss": "zhan_feifei",
+      "support_units": [
+        {"id": "tianji_huoren", "count": 2, "level_range": [4, 6]},
+        {"id": "tianji_xi", "count": 1, "level_range": [4, 5]}
+      ],
+      "special_mechanics": {
+        "phase_50": "战菲菲给攻击最高单位附加被报点",
+        "phase_30": "全体忠诚大幅下降",
+        "rage_skill": "第8回合《坐标共享》，全场被报点"
+      },
+      "difficulty": 3,
+      "recommended_chars": ["qing_jun", "hong_gong"],
+      "reward_multiplier": 1.1
+    },
+    {
+      "id": "zhenghe_fengbao",
+      "name": "整合风暴",
+      "description": "天玑晴整合全场，权力系统激活",
+      "base_boss": "tianji_qing",
+      "support_units": [
+        {"id": "tianji_hanjiangxue", "count": 1, "level_range": [5, 7]},
+        {"id": "tianji_xi", "count": 1, "level_range": [4, 6]},
+        {"id": "tianji_huoren", "count": 1, "level_range": [4, 5]}
+      ],
+      "special_mechanics": {
+        "phase_70": "天玑晴召唤天玑护卫",
+        "phase_50": "天玑晴召唤九歌资源官",
+        "phase_30": "全体忠诚-20，天玑晴进入盟主形态",
+        "rage_skill": "第8回合整合忠诚低于30的单位"
+      },
+      "difficulty": 5,
+      "recommended_chars": ["hua_luo", "lin_lord"],
+      "reward_multiplier": 1.5
+    },
+    {
+      "id": "jiuge_zhenghe",
+      "name": "九歌整合大会",
+      "description": "九歌皮神发起整合，解散通知发布",
+      "base_boss": "jiuge_pishen",
+      "support_units": [
+        {"id": "jiuge_xiaoshuai", "count": 1, "level_range": [5, 7]},
+        {"id": "jiuge_wenshu", "count": 1, "level_range": [4, 6]},
+        {"id": "jiuge_ziyuan", "count": 1, "level_range": [4, 5]}
+      ],
+      "special_mechanics": {
+        "phase_70": "召唤九歌资源官，敌方金币+80/回合",
+        "phase_40": "解散通知，清除所有增益",
+        "phase_20": "九歌皮神获得巨额护盾，沉默全场1回合",
+        "rage_skill": "第9回合《十三征预演》"
+      },
+      "difficulty": 5,
+      "recommended_chars": ["qing_jun", "cao_prime", "hong_gong"],
+      "reward_multiplier": 1.5
+    },
+    {
+      "id": "beifa_jingong",
+      "name": "北伐进攻",
+      "description": "北伐三兄弟全力进攻，前三回合压制",
+      "base_boss": "beifa",
+      "support_units": [
+        {"id": "captain", "count": 1, "level_range": [5, 7]},
+        {"id": "nan_guimi", "count": 1, "level_range": [5, 6]},
+        {"id": "beifa_advisor", "count": 1, "level_range": [4, 5]}
+      ],
+      "special_mechanics": {
+        "phase_100": "前三回合速度+20%，攻击+15%",
+        "phase_50": "北伐进入狂暴状态",
+        "phase_special": "第5回合判定林开存活，存活则触发认可",
+        "rage_skill": "第10回合北伐狂暴，全属性+50%"
+      },
+      "difficulty": 4,
+      "recommended_chars": ["lin_kai", "hua_luo", "feng_zi"],
+      "reward_multiplier": 1.4
+    },
+    {
+      "id": "huanjiang_zhengba",
+      "name": "混江争夺战",
+      "description": "多个势力混战，局势混乱",
+      "base_boss": "tianji_qing",
+      "support_units": [
+        {"id": "jiuge_pishen", "count": 1, "level_range": [5, 6]},
+        {"id": "beifa", "count": 1, "level_range": [5, 6]},
+        {"id": "zhan_fengyun", "count": 1, "level_range": [4, 5]}
+      ],
+      "special_mechanics": {
+        "phase_70": "随机一个单位获得增益",
+        "phase_50": "触发阵营混战，随机友方伤害",
+        "phase_30": "天玑晴发动整合",
+        "rage_skill": "第8回合全场大乱斗"
+      },
+      "difficulty": 5,
+      "recommended_chars": ["lin_lord", "qing_jun"],
+      "reward_multiplier": 1.6
+    },
+    {
+      "id": "lin_kai_fuxing",
+      "name": "林开复兴",
+      "description": "林开带领扬州高战反击",
+      "base_boss": "lin_kai",
+      "support_units": [
+        {"id": "hong_gong", "count": 1, "level_range": [5, 7]},
+        {"id": "qing_jun", "count": 1, "level_range": [5, 6]},
+        {"id": "hua_luo", "count": 1, "level_range": [4, 5]}
+      ],
+      "special_mechanics": {
+        "phase_70": "红共发动女友查账",
+        "phase_50": "情军斩首行动，优先攻击后排",
+        "phase_30": "林开进入我要当盟主状态",
+        "rage_skill": "第7回合扬州羁绊触发，全队复仇"
+      },
+      "difficulty": 3,
+      "recommended_chars": ["tianji_qing", "beifa"],
+      "reward_multiplier": 1.2
+    }
+  ],
+  "combination_weights": {
+    "normal_week": {
+      "shaokao_jingong": 30,
+      "baodian_jingong": 25,
+      "beifa_jingong": 20,
+      "lin_kai_fuxing": 25
+    },
+    "fanzhuo_week": {
+      "fanzhuo_weiji": 40,
+      "shaokao_jingong": 20,
+      "baodian_jingong": 20,
+      "lin_kai_fuxing": 20
+    },
+    "zhenghe_week": {
+      "zhenghe_fengbao": 30,
+      "jiuge_zhenghe": 30,
+      "huanjiang_zhengba": 40
+    },
+    "beifa_week": {
+      "beifa_jingong": 50,
+      "huanjiang_zhengba": 30,
+      "lin_kai_fuxing": 20
+    }
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "events": [
+    {
+      "id": "hongbao",
+      "name": "群里发红包",
+      "trigger_type": "round_start",
+      "weight": 10,
+      "description": "群里突然发红包",
+      "battle_effect": {
+        "action": "pause_combat",
+        "skip_round": 1,
+        "heal_random": true,
+        "zhan_fengyun_bonus": 50
+      },
+      "related_characters": ["zhan_fengyun"],
+      "related_factions": ["zhan"],
+      "report_text": "群里突然发红包，{actor}第一个抢到。"
+    },
+    {
+      "id": "maofan_kai骂",
+      "name": "盟频开骂",
+      "trigger_type": "round_start",
+      "weight": 8,
+      "description": "盟频开始吵架",
+      "battle_effect": {
+        "all_mouth": 20,
+        "highest_mouth_atk": 10,
+        "highest_mouth_def": -10
+      },
+      "related_characters": [],
+      "related_factions": ["yangzhou"],
+      "report_text": "盟频开骂，{actor}的嘴臭+20，气势汹汹准备开撕。"
+    },
+    {
+      "id": "zhihui_diaoxian",
+      "name": "指挥掉线",
+      "trigger_type": "round_start",
+      "weight": 6,
+      "description": "指挥突然掉线",
+      "battle_effect": {
+        "main_leader_skip_chance": 30
+      },
+      "related_characters": [],
+      "related_factions": [],
+      "report_text": "指挥突然掉线，{actor}本回合有30%概率跳过行动。"
+    },
+    {
+      "id": "shaokao_kaiye",
+      "name": "烧烤摊开业",
+      "trigger_type": "round_start",
+      "weight": 7,
+      "description": "烧烤摊突然开业",
+      "battle_effect": {
+        "hanjiangxue_heal": "hp_20%",
+        "lin_kai_possible_break": true,
+        "hong_gong_trigger_check": true
+      },
+      "related_characters": ["tianji_hanjiangxue", "lin_kai", "hong_gong"],
+      "related_factions": ["tianji", "yangzhou"],
+      "report_text": "烧烤摊突然开业，寒江雪开始营业，林开陷入纠结..."
+    },
+    {
+      "id": "ganglai_buzhidao",
+      "name": "刚来不知道",
+      "trigger_type": "skill_trigger",
+      "weight": 5,
+      "description": "九歌小帅表示刚来不知道",
+      "battle_effect": {
+        "jiuge_xiaoshuai_clear_debuff": true,
+        "random_no_debuff_gain": "不粘锅"
+      },
+      "related_characters": ["jiuge_xiaoshuai"],
+      "related_factions": ["jiuge"],
+      "report_text": "九歌小帅表示：刚来，不知道啊~ 并清除了自身负面状态。"
+    },
+    {
+      "id": "jietu_faqun",
+      "name": "截图发群",
+      "trigger_type": "after_damage",
+      "weight": 4,
+      "description": "有人截图发群装逼",
+      "battle_effect": {
+        "highest_dps_gain": {"status": "装逼", "dmg_up": 20}
+      },
+      "related_characters": [],
+      "related_factions": [],
+      "report_text": "{actor}上一回合输出爆炸，截图发群装逼，下次伤害+20%。"
+    },
+    {
+      "id": "banye_xiaye",
+      "name": "半夜下野",
+      "trigger_type": "round_start",
+      "weight": 5,
+      "description": "有人深夜下野",
+      "battle_effect": {
+        "low_loyalty_leave_chance": {"loyalty_below": 40, "duration": 1},
+        "b_lin_double_chance": true
+      },
+      "related_characters": ["b_lin"],
+      "related_factions": ["yangzhou"],
+      "report_text": "半夜有人下野，{actor}趁乱离场1回合。"
+    },
+    {
+      "id": "gaozhan_jiti_shangxian",
+      "name": "高战集体上线",
+      "trigger_type": "round_start",
+      "weight": 6,
+      "description": "扬州高战集体上线",
+      "battle_effect": {
+        "random_dps_extra_attack": true,
+        "qing_jun_priority": true
+      },
+      "related_characters": ["qing_jun", "lin_kai"],
+      "related_factions": ["yangzhou"],
+      "report_text": "扬州高战集体上线，{actor}立即追加一次普攻！"
+    },
+    {
+      "id": "zhanshi_kaifan",
+      "name": "战氏开饭",
+      "trigger_type": "round_start",
+      "weight": 8,
+      "description": "战氏饭局开席",
+      "battle_effect": {
+        "generate_meal_tickets": 2,
+        "zhan_fengyun_priority": true
+      },
+      "related_characters": ["zhan_fengyun", "zhan_feifei", "fanzhuo_hufa"],
+      "related_factions": ["zhan"],
+      "report_text": "战氏饭局开席！生成2张饭票，战风云第一个落座。"
+    },
+    {
+      "id": "jiuge_fagonggao",
+      "name": "九歌发公告",
+      "trigger_type": "round_start",
+      "weight": 7,
+      "description": "九歌发布整合公告",
+      "battle_effect": {
+        "enemy_all_loyalty": -10,
+        "jiuge_gain_gold": 20
+      },
+      "related_characters": ["jiuge_pishen", "jiuge_wenshu"],
+      "related_factions": ["jiuge"],
+      "report_text": "九歌发公告：即将进行整合，请各方做好准备。敌方全体忠诚-10。"
+    },
+    {
+      "id": "yulun_baozha",
+      "name": "舆论爆炸",
+      "trigger_type": "special",
+      "weight": 10,
+      "description": "世界频道带节奏",
+      "battle_effect": {
+        "all_loyalty": -10,
+        "all_mouth": 20,
+        "status": "舆论爆炸"
+      },
+      "related_characters": [],
+      "related_factions": ["tianji"],
+      "report_text": "世界频道突然带节奏，舆论爆炸！全场忠诚-10，嘴臭+20。"
+    },
+    {
+      "id": "beifa_renke",
+      "name": "北伐认可",
+      "trigger_type": "special",
+      "weight": 5,
+      "description": "北伐认可林开",
+      "battle_effect": {
+        "lin_kai_shield": true,
+        "beifa_dmg_reduce": 20,
+        "alliance_buff": true
+      },
+      "related_characters": ["beifa", "lin_kai"],
+      "related_factions": ["beifa", "yangzhou"],
+      "report_text": "北伐：打过才知道是不是兄弟。林开撑住！全队获得认可加成。"
+    }
+  ]
+}

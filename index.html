@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>沪少征服录 - 启动器</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+        h1 {
+            font-size: 3rem;
+            color: #e74c3c;
+            text-shadow: 0 0 20px rgba(231, 76, 60, 0.5);
+            margin-bottom: 1rem;
+        }
+        .subtitle {
+            color: #bdc3c7;
+            margin-bottom: 3rem;
+            font-size: 1.2rem;
+        }
+        .start-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            width: 300px;
+        }
+        .btn {
+            padding: 1rem 2rem;
+            font-size: 1.1rem;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .btn-backend {
+            background: linear-gradient(135deg, #27ae60, #2ecc71);
+            color: white;
+        }
+        .btn-frontend {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+        }
+        .btn-both {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            color: white;
+        }
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+        }
+        .status {
+            margin-top: 2rem;
+            padding: 1rem;
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            width: 400px;
+            text-align: center;
+        }
+        .status-item {
+            margin: 0.5rem 0;
+        }
+        .status-ok { color: #2ecc71; }
+        .status-error { color: #e74c3c; }
+        .features {
+            margin-top: 2rem;
+            text-align: center;
+            color: #95a5a6;
+        }
+        .features p { margin: 0.3rem 0; }
+    </style>
+</head>
+<body>
+    <h1>沪少征服录</h1>
+    <p class="subtitle">一款基于群友真实经历改编的搞笑卡牌闯关游戏</p>
+    
+    <div class="start-buttons">
+        <button class="btn btn-both" onclick="startBoth()">🚀 启动全部</button>
+        <button class="btn btn-backend" onclick="startBackend()">⚡ 启动后端 (FastAPI)</button>
+        <button class="btn btn-frontend" onclick="startFrontend()">🎮 启动前端 (Vue)</button>
+    </div>
+    
+    <div class="status" id="status">
+        <p>点击按钮启动服务...</p>
+    </div>
+    
+    <div class="features">
+        <p>🎴 抽卡收集 | ⚔️ 自动战斗 | 📜 搞笑战报</p>
+        <p>🎭 随机剧情 | 😂 群友梗传播</p>
+    </div>
+
+    <script>
+        function startBoth() {
+            updateStatus('正在启动后端...', '');
+            fetch('/api/').then(() => {
+                updateStatus('后端已启动: http://localhost:8000', 'ok');
+            }).catch(() => {
+                updateStatus('后端启动失败，请手动启动后端', 'error');
+            });
+            
+            window.open('http://localhost:3000', '_blank');
+        }
+        
+        function startBackend() {
+            updateStatus('后端地址: http://localhost:8000', 'ok');
+            window.open('http://localhost:8000/docs', '_blank');
+        }
+        
+        function startFrontend() {
+            window.open('http://localhost:3000', '_blank');
+        }
+        
+        function updateStatus(msg, type) {
+            document.getElementById('status').innerHTML = 
+                `<div class="status-item ${type === 'ok' ? 'status-ok' : type === 'error' ? 'status-error' : ''}">${msg}</div>`;
+        }
+    </script>
+</body>
+</html>

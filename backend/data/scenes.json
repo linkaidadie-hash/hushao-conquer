@@ -1,0 +1,68 @@
+{
+  "scenes": [
+    {
+      "id": "group_chat",
+      "name": "群聊大厅",
+      "description": "微信群聊界面，消息气泡刷屏",
+      "background_keywords": "手机截图风格, 群聊界面, 消息气泡, emoji表情, meme风格",
+      "faction_match": ["yangzhou", "tianji", "zhan"],
+      "event_types": ["红包", "吵架", "下野", "日常"]
+    },
+    {
+      "id": "shaokao",
+      "name": "烧烤摊",
+      "description": "路边烧烤摊，烟火气夏天夜晚",
+      "background_keywords": "烧烤摊, 烟火气, 路边摊, 烤串签子, 啤酒, 夏天夜晚, 霓虹灯",
+      "faction_match": ["tianji", "zhan"],
+      "event_types": ["烧烤", "交易", "骗局"]
+    },
+    {
+      "id": "yangzhou_mengpin",
+      "name": "扬州盟频",
+      "description": "扬州盟频道大厅，热血高战集结",
+      "background_keywords": "盟频大厅, 战旗飘扬, 地图大屏, 指挥中心, 热血, 混乱, 高战集结",
+      "faction_match": ["yangzhou"],
+      "event_types": ["吵架", "战斗", "指挥", "集结"]
+    },
+    {
+      "id": "fanzhuo",
+      "name": "饭桌现场",
+      "description": "聚餐饭桌，菜肴丰盛",
+      "background_keywords": "饭桌, 聚餐包间, 菜肴丰盛, 筷子飞舞, 碗筷, 生活气息, 热闹",
+      "faction_match": ["zhan"],
+      "event_types": ["饭局", "蹭饭", "交易"]
+    },
+    {
+      "id": "zhoufu",
+      "name": "州府大厅",
+      "description": "古风州府大厅，权谋氛围",
+      "background_keywords": "州府大厅, 古风建筑, 权谋氛围, 政治感, 公告牌, 令旗",
+      "faction_match": ["jiuge", "yangzhou"],
+      "event_types": ["整合", "公告", "政治"]
+    },
+    {
+      "id": "jiuge_meeting",
+      "name": "九歌会议厅",
+      "description": "九歌整合会议室，秩序感",
+      "background_keywords": "会议室, 九歌标志, 政治压迫, 整合公告, 秩序感, 白纸黑字",
+      "faction_match": ["jiuge"],
+      "event_types": ["整合", "公告", "政治"]
+    },
+    {
+      "id": "beifa_front",
+      "name": "北伐战场",
+      "description": "北伐前线战场，压迫感",
+      "background_keywords": "前线战场, 军营帐篷, 战鼓, 紧张感, 压迫, 兄弟情, 热血",
+      "faction_match": ["beifa"],
+      "event_types": ["战斗", "对峙", "兄弟"]
+    },
+    {
+      "id": "tianji_street",
+      "name": "天玑街头",
+      "description": "混乱街头，乐子现场",
+      "background_keywords": "街头, 混乱, 霓虹灯, 深夜, 抽象氛围, 随机事件, 乐子人",
+      "faction_match": ["tianji"],
+      "event_types": ["随机", "抽象", "乐子"]
+    }
+  ]
+}

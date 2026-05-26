@@ -1,0 +1,206 @@
+{
+  "statuses": [
+    {
+      "id": "破防",
+      "name": "破防",
+      "type": "debuff",
+      "effects": {
+        "def_modifier": -20,
+        "mouth_modifier": 20
+      },
+      "duration": 2,
+      "source": ["寒江雪", "喷子团", "金币亏空"],
+      "counter": ["红共", "花落"],
+      "description": "防御下降20%，嘴臭+20"
+    },
+    {
+      "id": "被报点",
+      "name": "被报点",
+      "type": "debuff",
+      "effects": {
+        "dmg_taken_modifier": 25
+      },
+      "duration": 2,
+      "source": ["战菲菲", "北伐斥候"],
+      "counter": ["红共", "曹丞相"],
+      "description": "受到伤害+25%"
+    },
+    {
+      "id": "摸鱼",
+      "name": "摸鱼",
+      "type": "debuff",
+      "effects": {
+        "skip_action": true,
+        "may_steal": true
+      },
+      "duration": 1,
+      "source": ["战风云", "摸鱼队长"],
+      "counter": ["林盟主", "红共"],
+      "description": "跳过行动，但可能偷资源"
+    },
+    {
+      "id": "信了",
+      "name": "信了",
+      "type": "debuff",
+      "effects": {
+        "skip_action": 1,
+        "steal_multiplier": 2
+      },
+      "duration": 1,
+      "source": ["寒江雪"],
+      "counter": ["红共"],
+      "description": "无法行动1回合，下次被偷钱效果翻倍"
+    },
+    {
+      "id": "下野",
+      "name": "下野",
+      "type": "debuff",
+      "effects": {
+        "leave_battle": 1
+      },
+      "duration": 1,
+      "source": ["B林"],
+      "counter": ["林盟主", "曹丞相"],
+      "description": "暂时离场1回合"
+    },
+    {
+      "id": "怀疑",
+      "name": "怀疑",
+      "type": "debuff",
+      "effects": {
+        "loyalty_decrease": 10
+      },
+      "duration": -1,
+      "source": ["战菲菲", "B林", "九歌文书"],
+      "counter": ["红共", "花落"],
+      "description": "每回合忠诚-10"
+    },
+    {
+      "id": "整合",
+      "name": "整合",
+      "type": "debuff",
+      "effects": {
+        "may_convert": {"loyalty_below": 30}
+      },
+      "duration": -1,
+      "source": ["九歌皮神", "天玑晴"],
+      "counter": ["高忠诚阵容", "快速斩首"],
+      "description": "忠诚低于30时可能被敌方收编"
+    },
+    {
+      "id": "查账",
+      "name": "查账",
+      "type": "debuff",
+      "effects": {
+        "steal_fail_rate": 30,
+        "may_recover": true
+      },
+      "duration": 2,
+      "source": ["红共"],
+      "counter": ["战氏账房"],
+      "description": "偷钱类技能成功率下降，部分金币可追回"
+    },
+    {
+      "id": "复仇",
+      "name": "复仇",
+      "type": "buff",
+      "effects": {
+        "atk_modifier": 20
+      },
+      "duration": 2,
+      "source": ["林开", "扬州羁绊"],
+      "counter": ["沉默", "控制"],
+      "description": "攻击+20%"
+    },
+    {
+      "id": "不粘锅",
+      "name": "不粘锅",
+      "type": "buff",
+      "effects": {
+        "transfer_negative": true
+      },
+      "duration": 1,
+      "source": ["九歌小帅"],
+      "counter": ["多段攻击", "情军斩首"],
+      "description": "把一次负面状态或致命伤害转移给别人"
+    },
+    {
+      "id": "发癫",
+      "name": "发癫",
+      "type": "debuff",
+      "effects": {
+        "atk_modifier": 30,
+        "target_random": true
+      },
+      "duration": 2,
+      "source": ["神鸡", "疯子", "小洛克", "天玑拱火人"],
+      "counter": ["红共", "花落"],
+      "description": "攻击+30%，但目标可能随机"
+    },
+    {
+      "id": "舆论爆炸",
+      "name": "舆论爆炸",
+      "type": "debuff",
+      "effects": {
+        "all_loyalty_decrease": 10,
+        "all_mouth_increase": 20
+      },
+      "duration": 1,
+      "source": ["喷子团", "Boss阶段", "随机事件"],
+      "counter": ["高忠诚阵容"],
+      "description": "全场忠诚-10，嘴臭+20"
+    },
+    {
+      "id": "被集火",
+      "name": "被集火",
+      "type": "debuff",
+      "effects": {
+        "dmg_taken_modifier": 20
+      },
+      "duration": 2,
+      "source": ["林盟主"],
+      "counter": [],
+      "description": "被标记为目标，受伤+20%"
+    },
+    {
+      "id": "饭局渐入佳境",
+      "name": "饭局渐入佳境",
+      "type": "buff",
+      "effects": {
+        "heal_per_turn": 10,
+        "def_modifier": 15
+      },
+      "duration": -1,
+      "source": ["战风云饭票3~5"],
+      "counter": [],
+      "description": "战风云饭票3~5张时进入，回血增强"
+    },
+    {
+      "id": "全盟吃席",
+      "name": "全盟吃席",
+      "type": "buff",
+      "effects": {
+        "heal_per_turn": 15,
+        "def_modifier": 25
+      },
+      "duration": -1,
+      "source": ["战风云饭票6~9"],
+      "counter": [],
+      "description": "战风云饭票6~9张时进入，获得额外减伤"
+    },
+    {
+      "id": "饭桌统治",
+      "name": "饭桌统治",
+      "type": "buff",
+      "effects": {
+        "atk_modifier": 30,
+        "def_modifier": 30,
+        "ready_rage": true
+      },
+      "duration": -1,
+      "source": ["战风云饭票10+"],
+      "counter": [],
+      "description": "战风云饭票10张以上时进入，准备释放饭桌清算"
+    }
+  ]
+}

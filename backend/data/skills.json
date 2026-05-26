@@ -1,0 +1,276 @@
+{
+  "skills": {
+    "我要当盟主": {
+      "type": "active",
+      "cooldown": 3,
+      "target": "self_team",
+      "effects": [
+        {"type": "buff_atk", "value": 15, "duration": 2, "target": "team"},
+        {"type": "special", "condition": "gold_below_50", "effect": "复仇"}
+      ],
+      "description": "全队攻击+15%，持续2回合。如果己方金币低于50，林开额外获得复仇。"
+    },
+    "女友查账": {
+      "type": "active",
+      "cooldown": 3,
+      "target": "self_team",
+      "effects": [
+        {"type": "clear_debuff", "conditions": ["信了", "破防", "怀疑"], "target": "team_one"},
+        {"type": "silence", "condition": "stolen_over_80", "target": "max_stealer"},
+        {"type": "recover_gold", "value": 30, "condition": "lin_kai_present"}
+      ],
+      "description": "清除己方1个信了/破防/怀疑状态。如果敌方本场偷钱超过80，沉默偷钱最多者1回合。追回本场被偷金币的30%。"
+    },
+    "全盟集火": {
+      "type": "active",
+      "cooldown": 3,
+      "target": "enemy",
+      "effects": [
+        {"type": "mark", "duration": 2},
+        {"type": "buff_dmg_marked", "value": 20},
+        {"type": "buff_dmg_marked_beibaodian", "value": 35, "condition": "被报点"}
+      ],
+      "description": "标记敌方一个目标2回合。己方攻击标记目标时伤害+20%。如果目标处于被报点，额外+15%。"
+    },
+    "借刀杀人": {
+      "type": "active",
+      "cooldown": 4,
+      "target": "enemy",
+      "effects": [
+        {"type": "friend_turn_against", "target": "highest_atk"},
+        {"type": "buff_dmg", "value": 30, "condition": "舆论爆炸"}
+      ],
+      "description": "让敌方攻击最高单位攻击敌方随机队友一次。如果目标处于舆论爆炸，伤害+30%。"
+    },
+    "斩首行动": {
+      "type": "active",
+      "cooldown": 3,
+      "target": "enemy_back",
+      "effects": [
+        {"type": "dmg", "value": 180},
+        {"type": "dmg", "value": 220, "condition": "被报点"},
+        {"type": "extra_attack", "condition": "kill"}
+      ],
+      "description": "优先攻击敌方后排/辅助目标，造成180%伤害。如果目标处于被报点，伤害提升到220%。击杀后立即追加普攻。"
+    },
+    "稳住别送": {
+      "type": "active",
+      "cooldown": 3,
+      "target": "team_lowest_hp",
+      "effects": [
+        {"type": "heal", "value": 180},
+        {"type": "clear_debuff", "conditions": ["破防", "怀疑"]}
+      ],
+      "description": "治疗血量最低队友，治疗量=攻击×180%。清除1个破防/怀疑。"
+    },
+    "鸡叫冲锋": {
+      "type": "active",
+      "cooldown": 3,
+      "target": "enemy_random",
+      "effects": [
+        {"type": "multi_attack", "count": 3, "value": 80},
+        {"type": "multi_attack_plus", "count": 1, "condition": "发癫", "warning": "目标可能包含己方"}
+      ],
+      "description": "随机攻击敌方3次，每次80%伤害。如果自身处于发癫，攻击次数+1，但目标可能包含己方。"
+    },
+    "越打越疯": {
+      "type": "active",
+      "cooldown": 4,
+      "target": "enemy_all",
+      "effects": [
+        {"type": "sacrifice_hp", "value": 20},
+        {"type": "dmg_all", "value": 120},
+        {"type": "dmg_all", "value": 160, "condition": "hp_below_40"}
+      ],
+      "description": "消耗自身当前生命20%，对敌方全体造成120%伤害。如果自身血量低于40%，伤害提升到160%。"
+    },
+    "我先下野": {
+      "type": "active",
+      "cooldown": 4,
+      "target": "self",
+      "effects": [
+        {"type": "leave_battle", "duration": 1, "immune": true},
+        {"type": "return_judge", "condition": "loyalty"}
+      ],
+      "description": "离场1回合，期间免疫伤害。返回时根据忠诚判断：≥60回己方，30~59随机位置，<30可能加入敌方1回合。"
+    },
+    "我点错了": {
+      "type": "active",
+      "cooldown": 3,
+      "target": "random",
+      "effects": [
+        {"type": "random_effect", "probabilities": {"enemy": 50, "self": 25, "heal": 25}}
+      ],
+      "description": "随机释放一个低级效果。50%攻击敌方，25%攻击己方，25%治疗随机单位。"
+    },
+    "蹭饭大师": {
+      "type": "active",
+      "cooldown": 3,
+      "target": "enemy",
+      "effects": [
+        {"type": "steal_gold", "value": 50},
+        {"type": "steal_gold", "value": 80, "condition": "破防"},
+        {"type": "heal", "value": 120}
+      ],
+      "description": "偷取敌方50金币，并回复自身攻击×120%的生命。如果目标处于破防，偷取80金币。"
+    },
+    "坐标共享": {
+      "type": "active",
+      "cooldown": 3,
+      "target": "enemy_highest_atk",
+      "effects": [
+        {"type": "apply_status", "status": "被报点", "duration": 2},
+        {"type": "debuff_loyalty", "value": 15}
+      ],
+      "description": "给敌方攻击最高单位附加被报点，持续2回合。目标忠诚-15。"
+    },
+    "占座": {
+      "type": "active",
+      "cooldown": 3,
+      "target": "self",
+      "effects": [
+        {"type": "taunt", "duration": 2},
+        {"type": "shield_ally", "target": "zhan_fengyun"}
+      ],
+      "description": "嘲讽敌方2回合，替战风云承受一次伤害。"
+    },
+    "账目不清": {
+      "type": "active",
+      "cooldown": 4,
+      "target": "enemy",
+      "effects": [
+        {"type": "reduce_recover", "value": 50, "condition": "hong_gong_present"},
+        {"type": "steal_gold", "value": 30, "condition": "hong_gong_not_present"}
+      ],
+      "description": "让红共下一次查账追回金币减半。如果红共不在场，则偷取30金币。"
+    },
+    "烧烤158": {
+      "type": "active",
+      "cooldown": 4,
+      "target": "enemy",
+      "effects": [
+        {"type": "steal_gold", "value": 158},
+        {"type": "apply_status", "status": "破防", "condition": "gold_insufficient"},
+        {"type": "debuff_loyalty", "value": 20, "condition": "target_lin_kai"}
+      ],
+      "description": "偷取158金币。如果敌方金币不足158，附加破防。如果目标是林开，额外忠诚-20。"
+    },
+    "整合上位": {
+      "type": "active",
+      "cooldown": 3,
+      "target": "enemy_low_hp",
+      "effects": [
+        {"type": "absorb", "if_no_minion": "debuff_all_loyalty_10"}
+      ],
+      "description": "吸收一个残血杂兵，回复生命并获得1层权力。如果无杂兵，降低敌方全体忠诚10。"
+    },
+    "我是谁我在哪": {
+      "type": "active",
+      "cooldown": 3,
+      "target": "random_any",
+      "effects": [
+        {"type": "random_effect", "probabilities": {"enemy": 50, "self_side": 30, "heal": 20}}
+      ],
+      "description": "随机攻击一个单位。50%攻击敌方，30%攻击己方，20%给随机单位回血。"
+    },
+    "拱火": {
+      "type": "active",
+      "cooldown": 3,
+      "target": "enemy_highest_mouth",
+      "effects": [
+        {"type": "apply_status", "status": "发癫"},
+        {"type": "debuff_loyalty", "value": 20, "condition": "already_fadian"}
+      ],
+      "description": "让嘴臭最高的敌方单位进入发癫。如果目标已经发癫，则忠诚-20。"
+    },
+    "压线推进": {
+      "type": "active",
+      "cooldown": 3,
+      "target": "enemy_front",
+      "effects": [
+        {"type": "dmg", "value": 160},
+        {"type": "debuff_def", "value": 20, "duration": 2}
+      ],
+      "description": "攻击前排，造成160%伤害，降低防御20%。"
+    },
+    "开船冲锋": {
+      "type": "active",
+      "cooldown": 3,
+      "target": "self_team",
+      "effects": [
+        {"type": "buff_spd", "value": 20, "duration": 2},
+        {"type": "extra_attack_front", "condition": "front_exists"}
+      ],
+      "description": "全队速度+20%，持续2回合。前排立即追加一次普攻。"
+    },
+    "语音指挥": {
+      "type": "active",
+      "cooldown": 3,
+      "target": "self_team",
+      "effects": [
+        {"type": "buff_spd", "value": 15, "duration": 2},
+        {"type": "debuff_hit", "value": 15, "target": "enemy", "duration": 2}
+      ],
+      "description": "己方速度+15%，敌方命中-15%，持续2回合。"
+    },
+    "战前部署": {
+      "type": "active",
+      "cooldown": 4,
+      "target": "self_team",
+      "effects": [
+        {"type": "buff_dmg", "value": 10, "duration": 3},
+        {"type": "buff_hit", "value": 10, "duration": 3}
+      ],
+      "description": "前三回合己方伤害+10%，命中+10%。"
+    },
+    "联盟整合": {
+      "type": "active",
+      "cooldown": 3,
+      "target": "enemy_low_loyalty",
+      "effects": [
+        {"type": "control", "loyalty_below": 40, "duration": 1},
+        {"type": "convert_permanent", "if_minion": true}
+      ],
+      "description": "控制忠诚低于40的敌方单位1回合。如果目标是杂兵，永久转化。"
+    },
+    "解散通知": {
+      "type": "active",
+      "cooldown": 5,
+      "target": "enemy",
+      "effects": [
+        {"type": "clear_all_buffs", "target": "enemy"},
+        {"type": "dmg_per_buff", "value": 80}
+      ],
+      "description": "清除敌方全部增益。每清除1个增益，造成一次80%伤害。"
+    },
+    "州府号令": {
+      "type": "active",
+      "cooldown": 4,
+      "target": "self",
+      "effects": [
+        {"type": "summon", "count": 2, "type": "jizhou_soldier"}
+      ],
+      "description": "召唤2个冀州兵。"
+    },
+    "资源调度": {
+      "type": "active",
+      "cooldown": 3,
+      "target": "boss",
+      "effects": [
+        {"type": "add_gold_boss", "value": 80},
+        {"type": "shield", "target": "jiuge_pishen", "condition": "jiuge_pishen_present"}
+      ],
+      "description": "敌方Boss金币+80。如果九歌皮神在场，额外给其加护盾。"
+    },
+    "发公告": {
+      "type": "active",
+      "cooldown": 3,
+      "target": "enemy_all",
+      "effects": [
+        {"type": "debuff_all_loyalty", "value": 10},
+        {"type": "apply_status_random", "status": "怀疑"}
+      ],
+      "description": "敌方全体忠诚-10。随机一名敌方角色进入怀疑。"
+    }
+  }
+}

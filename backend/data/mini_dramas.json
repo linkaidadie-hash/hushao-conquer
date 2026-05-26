@@ -1,0 +1,165 @@
+{
+  "mini_dramas": [
+    {
+      "id": "shaokao_158",
+      "name": "烧烤158",
+      "triggers": ["battle_start", "steal_gold"],
+      "characters": ["tianji_hanjiangxue", "lin_kai"],
+      "lines": [
+        {"speaker": "寒江雪", "text": "兄弟，先转158，今天我请客烧烤。"},
+        {"speaker": "林开", "text": "好的，马上转！"},
+        {"speaker": "寒江雪", "text": "收到，158到账，烧烤摊开业！"},
+        {"speaker": "红共", "text": "等等，你又信了？"}
+      ],
+      "effects": {"steal_gold": 158},
+      "funny_level": 5
+    },
+    {
+      "id": "lai_bu_zhi_dao",
+      "name": "刚来不知道",
+      "triggers": ["jiuge_xiaoshuai_skill"],
+      "characters": ["jiuge_xiaoshuai"],
+      "lines": [
+        {"speaker": "九歌小帅", "text": "我刚来，不知道啊~"},
+        {"speaker": "九歌小帅", "text": "这个锅我不背。"},
+        {"speaker": "九歌小帅", "text": "要不你问问别人？"}
+      ],
+      "effects": {"clear_debuff": true},
+      "funny_level": 4
+    },
+    {
+      "id": "baodian_fufei",
+      "name": "报点菲菲",
+      "triggers": ["zhan_feifei_skill"],
+      "characters": ["zhan_feifei"],
+      "lines": [
+        {"speaker": "战菲菲", "text": "坐标发群里了，你们快来！"},
+        {"speaker": "敌方", "text": "收到收到"},
+        {"speaker": "我方", "text": "等等，谁在报点？"}
+      ],
+      "effects": {"被报点": true},
+      "funny_level": 4
+    },
+    {
+      "id": "chifan_fengyun",
+      "name": "蹭饭风云",
+      "triggers": ["zhan_fengyun_skill"],
+      "characters": ["zhan_fengyun", "fanzhuo_hufa"],
+      "lines": [
+        {"speaker": "战风云", "text": "今天有人请客吗？"},
+        {"speaker": "饭桌护法", "text": "这桌菜我先占了，谁也别动。"},
+        {"speaker": "战风云", "text": "好的，我坐这边蹭蹭。"}
+      ],
+      "effects": {"steal_gold": 50},
+      "funny_level": 5
+    },
+    {
+      "id": "lin_kai_xin_le",
+      "name": "林开又信了",
+      "triggers": ["lin_kai_tricked"],
+      "characters": ["lin_kai", "hong_gong"],
+      "lines": [
+        {"speaker": "林开", "text": "这次我绝对不会信了！"},
+        {"speaker": "寒江雪", "text": "真的吗？兄弟？"},
+        {"speaker": "林开", "text": "等等，让我再想想..."},
+        {"speaker": "红共", "text": "你又信了！"}
+      ],
+      "effects": {"信了": true},
+      "funny_level": 5
+    },
+    {
+      "id": "jiuge_zhenghe",
+      "name": "九歌整合",
+      "triggers": ["jiuge_pishen_skill"],
+      "characters": ["jiuge_pishen", "jiuge_xiaoshuai"],
+      "lines": [
+        {"speaker": "九歌皮神", "text": "同盟整合是正常的流程。"},
+        {"speaker": "九歌小帅", "text": "我刚来，不知道有这个流程啊。"},
+        {"speaker": "九歌皮神", "text": "流程合规，请各位签字。"}
+      ],
+      "effects": {"integrate": true},
+      "funny_level": 4
+    },
+    {
+      "id": "beifa_chongzheng",
+      "name": "北伐冲锋",
+      "triggers": ["beifa_skill", "captain_skill"],
+      "characters": ["beifa", "captain", "nan_guimi"],
+      "lines": [
+        {"speaker": "船长", "text": "上船，开冲！"},
+        {"speaker": "北伐", "text": "压线推进！"},
+        {"speaker": "男闺蜜", "text": "先上麦，我来指挥！"},
+        {"speaker": "林开", "text": "撑住，撑住...！"}
+      ],
+      "effects": {"spd_up": true},
+      "funny_level": 4
+    },
+    {
+      "id": "shen_ji_fadian",
+      "name": "神鸡发癫",
+      "triggers": ["shen_ji_skill"],
+      "characters": ["shen_ji"],
+      "lines": [
+        {"speaker": "神鸡", "text": "鸡叫！"},
+        {"speaker": "神鸡", "text": "鸡叫！鸡叫！"},
+        {"speaker": "神鸡", "text": "？？？我打谁？"},
+        {"speaker": "神鸡", "text": "算了随便打一个！"}
+      ],
+      "effects": {"发癫": true},
+      "funny_level": 5
+    },
+    {
+      "id": "qing_jun_zhanshou",
+      "name": "情军斩首",
+      "triggers": ["qing_jun_skill"],
+      "characters": ["qing_jun"],
+      "lines": [
+        {"speaker": "情军", "text": "后排已经没了。"},
+        {"speaker": "敌方后排", "text": "等等，我是辅助——"},
+        {"speaker": "情军", "text": "下一个。"}
+      ],
+      "effects": {"斩杀": true},
+      "funny_level": 3
+    },
+    {
+      "id": "b_lin_xiaye",
+      "name": "B林下野",
+      "triggers": ["b_lin_skill"],
+      "characters": ["b_lin"],
+      "lines": [
+        {"speaker": "B林", "text": "我先下野了。"},
+        {"speaker": "队友", "text": "等等，战斗还没结束！"},
+        {"speaker": "B林", "text": "战术性撤退，你们顶住。"}
+      ],
+      "effects": {"下野": true},
+      "funny_level": 5
+    },
+    {
+      "id": "hong_gong_chazhang",
+      "name": "红共查账",
+      "triggers": ["hong_gong_skill", "steal_detected"],
+      "characters": ["hong_gong"],
+      "lines": [
+        {"speaker": "红共", "text": "等等，谁动了我的钱？"},
+        {"speaker": "寒江雪", "text": "不是我！"},
+        {"speaker": "战风云", "text": "也不关我事！"},
+        {"speaker": "红共", "text": "全部查一遍。"}
+      ],
+      "effects": {"追回金币": true},
+      "funny_level": 4
+    },
+    {
+      "id": "zhan_shi_kaifan",
+      "name": "战氏开饭",
+      "triggers": ["饭票", "round_3"],
+      "characters": ["zhan_fengyun", "zhan_feifei", "fanzhuo_hufa"],
+      "lines": [
+        {"speaker": "战风云", "text": "饭局开席了！"},
+        {"speaker": "饭桌护法", "text": "我先占座，谁也别动。"},
+        {"speaker": "战菲菲", "text": "坐标共享，大家快来吃！"}
+      ],
+      "effects": {"饭票": 2},
+      "funny_level": 4
+    }
+  ]
+}

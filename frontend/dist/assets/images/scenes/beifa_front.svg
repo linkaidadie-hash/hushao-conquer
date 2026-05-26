@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200">
+  <defs>
+    <linearGradient id="scene_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#16213e;stop-opacity:1"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- 背景 -->
+  <rect width="400" height="200" fill="url(#scene_bg)"/>
+  
+  <!-- 网格装饰 -->
+  <g stroke="white" stroke-opacity="0.05" stroke-width="1">
+    <line x1="0" y1="50" x2="400" y2="50"/>
+    <line x1="0" y1="100" x2="400" y2="100"/>
+    <line x1="0" y1="150" x2="400" y2="150"/>
+    <line x1="100" y1="0" x2="100" y2="200"/>
+    <line x1="200" y1="0" x2="200" y2="200"/>
+    <line x1="300" y1="0" x2="300" y2="200"/>
+  </g>
+  
+  <!-- 场景图标 -->
+  <text x="200" y="80" font-size="60" text-anchor="middle" opacity="0.5">⚔️</text>
+  
+  <!-- 场景名 -->
+  <text x="200" y="130" font-size="24" font-weight="bold" fill="white" text-anchor="middle">北伐战场</text>
+  
+  <!-- 风格标签 -->
+  <text x="200" y="160" font-size="12" fill="#95a5a6" text-anchor="middle">搞笑 · 抽象 · 动漫风格</text>
+  
+  <!-- 底部装饰 -->
+  <rect x="0" y="190" width="400" height="10" fill="#3498db" opacity="0.3"/>
+</svg>

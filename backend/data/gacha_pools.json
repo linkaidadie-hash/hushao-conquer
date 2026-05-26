@@ -1,0 +1,88 @@
+{
+  "gacha_pools": {
+    "normal": {
+      "name": "群友招募",
+      "description": "普通卡池，每日免费1抽",
+      "rates": {
+        "SSR": 3,
+        "SR": 17,
+        "R": 80
+      },
+      "pity": {
+        "sr": 10,
+        "ssr": 50
+      },
+      "cost": {
+        "single": 200,
+        "multi": 1800
+      },
+      "free_daily": 1
+    },
+    "shashaoxiaochang": {
+      "name": "烧烤卡池",
+      "description": "第一章Boss奖励解锁",
+      "unlock_condition": {
+        "stage_id": "1-5",
+        "action": "first_clear"
+      },
+      "rates": {
+        "SSR": 5,
+        "SR": 25,
+        "R": 70
+      },
+      "featured_cards": ["tianji_hanjiangxue", "tianji_xi", "tianji_huoren"],
+      "pity": {
+        "sr": 10,
+        "ssr": 40
+      },
+      "cost": {
+        "single": 300,
+        "multi": 2700
+      }
+    },
+    "yangzhou_neiluan": {
+      "name": "扬州内乱卡池",
+      "description": "第二章Boss奖励解锁",
+      "unlock_condition": {
+        "stage_id": "2-5",
+        "action": "first_clear"
+      },
+      "rates": {
+        "SSR": 5,
+        "SR": 25,
+        "R": 70
+      },
+      "featured_cards": ["zhan_fengyun", "zhan_feifei", "fanzhuo_hufa", "zhan_accountant"],
+      "pity": {
+        "sr": 10,
+        "ssr": 40
+      },
+      "cost": {
+        "single": 300,
+        "multi": 2700
+      }
+    },
+    "zheng_fu": {
+      "name": "整合卡池",
+      "description": "第三章Boss奖励解锁",
+      "unlock_condition": {
+        "stage_id": "3-5",
+        "action": "first_clear"
+      },
+      "rates": {
+        "SSR": 8,
+        "SR": 27,
+        "R": 65
+      },
+      "featured_cards": ["tianji_qing", "jiuge_pishen", "jiuge_xiaoshuai"],
+      "pity": {
+        "sr": 10,
+        "ssr": 35
+      },
+      "cost": {
+        "single": 400,
+        "multi": 3600
+      }
+    }
+  }
+}

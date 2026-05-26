@@ -1,0 +1,236 @@
+{
+  "random_situations": [
+    {
+      "id": "qun_lia_hongbao",
+      "name": "群里发红包",
+      "category": "positive",
+      "weight": 15,
+      "effects": {
+        "player_gold": {"min": 50, "max": 200},
+        "random_heal": {"chance": 30, "heal_percent": 10}
+      },
+      "narrative": [
+        "群里突然有人发了红包！",
+        "{{actor}}眼疾手快，第一个抢到了！",
+        "红包金额：{{gold}}金币"
+      ],
+      "battle_impact": "暂停1回合，随机回血"
+    },
+    {
+      "id": "mengpin_kaishi_zhangkou",
+      "name": "盟频开骂",
+      "category": "chaos",
+      "weight": 12,
+      "effects": {
+        "all_mouth": 20,
+        "highest_mouth_atk_up": 10,
+        "highest_mouth_def_down": 10
+      },
+      "narrative": [
+        "盟频突然热闹起来...",
+        "{{actor}}：「你们这些人...」",
+        "双方嘴臭值上升，战斗更加混乱"
+      ],
+      "battle_impact": "嘴臭+20，最高嘴臭者攻击+10%防御-10%"
+    },
+    {
+      "id": "zhihui_diaoxian",
+      "name": "指挥掉线",
+      "category": "negative",
+      "weight": 8,
+      "effects": {
+        "main_leader_skip_chance": 30
+      },
+      "narrative": [
+        "指挥：「等我一下，我网不好——」",
+        "然后就掉线了",
+        "{{actor}}本回合有30%概率跳过行动"
+      ],
+      "battle_impact": "主将30%跳过行动"
+    },
+    {
+      "id": "shaokao_t摊位_kaiye",
+      "name": "烧烤摊开业",
+      "category": "chaos",
+      "weight": 10,
+      "effects": {
+        "hanjiangxue_heal": 20,
+        "lin_kai_trick": {"chance": 50, "effect": "破防"},
+        "hong_gong_check": true
+      },
+      "narrative": [
+        "天玑寒江雪：「兄弟们，烧烤摊开业了！」",
+        "林开陷入了纠结...",
+        "红共在旁边准备查账"
+      ],
+      "battle_impact": "寒江雪回血，林开可能破防，红共触发查账"
+    },
+    {
+      "id": "ganglai_buzhidao",
+      "name": "刚来不知道",
+      "category": "neutral",
+      "weight": 6,
+      "effects": {
+        "jiuge_xiaoshuai_clear_debuff": true,
+        "random_unit_no_debuff": true
+      },
+      "narrative": [
+        "九歌小帅：「我刚来，不知道啊~」",
+        "顺便清除了自己的负面状态",
+        "随机一个单位获得不粘锅"
+      ],
+      "battle_impact": "九歌小帅清负面，随机获得不粘锅"
+    },
+    {
+      "id": "jietu_faqun_zhuangbi",
+      "name": "截图发群装逼",
+      "category": "positive",
+      "weight": 7,
+      "effects": {
+        "last_round_top_dps": {"status": "装逼", "dmg_up": 20}
+      },
+      "narrative": [
+        "{{actor}}上一回合输出爆炸",
+        "截图发群：「就这？」",
+        "获得装逼状态，下次伤害+20%"
+      ],
+      "battle_impact": "上回合最高输出获得装逼状态，伤害+20%"
+    },
+    {
+      "id": "banye_xiaye",
+      "name": "半夜下野",
+      "category": "negative",
+      "weight": 8,
+      "effects": {
+        "low_loyalty_leave": {"loyalty_below": 40, "duration": 1},
+        "b_lin_chance_double": true
+      },
+      "narrative": [
+        "凌晨三点，群里突然安静",
+        "{{actor}}悄悄发了条消息：「我先下野了」",
+        "忠诚低的角色可能离场1回合"
+      ],
+      "battle_impact": "低忠诚角色离场，B林概率翻倍"
+    },
+    {
+      "id": "gaozhan_jiti_shangxian",
+      "name": "高战集体上线",
+      "category": "positive",
+      "weight": 10,
+      "effects": {
+        "random_dps_extra_attack": true,
+        "qing_jun_priority": true
+      },
+      "narrative": [
+        "扬州高战集体上线！",
+        "{{actor}}立即追加一次普攻！",
+        "如果情军在，优先触发斩首"
+      ],
+      "battle_impact": "随机输出角色追加普攻"
+    },
+    {
+      "id": "zhanshi_kaifan",
+      "name": "战氏饭局开席",
+      "category": "positive",
+      "weight": 12,
+      "effects": {
+        "meal_ticket_generate": 2,
+        "zhan_fengyun_priority": true
+      },
+      "narrative": [
+        "战氏饭局正式开席！",
+        "生成2张饭票，战风云第一个落座",
+        "蹭饭正式开始"
+      ],
+      "battle_impact": "生成2张饭票，战风云优先获得"
+    },
+    {
+      "id": "jiuge_fagonggao",
+      "name": "九歌发公告",
+      "category": "negative",
+      "weight": 10,
+      "effects": {
+        "enemy_all_loyalty_minus": 10,
+        "jiuge_gain_gold": 20
+      },
+      "narrative": [
+        "九歌皮神：「请全体成员阅读通知。」",
+        "通知内容：「即将进行整合」",
+        "敌方全体忠诚-10，九歌阵营+20金币"
+      ],
+      "battle_impact": "敌方忠诚-10，九歌+20金币"
+    },
+    {
+      "id": "yulun_baozha_daigua",
+      "name": "舆论爆炸带节奏",
+      "category": "chaos",
+      "weight": 8,
+      "effects": {
+        "all_loyalty_minus": 10,
+        "all_mouth_plus": 20,
+        "status": "舆论爆炸"
+      },
+      "narrative": [
+        "世界频道突然带节奏",
+        "舆论爆炸！",
+        "全场忠诚-10，嘴臭+20"
+      ],
+      "battle_impact": "全场忠诚-10，嘴臭+20"
+    },
+    {
+      "id": "beifa_renke_zantong",
+      "name": "北伐认可",
+      "category": "positive",
+      "weight": 5,
+      "effects": {
+        "lin_kai_shield": true,
+        "beifa_dmg_reduce": 20,
+        "alliance_buff": true
+      },
+      "narrative": [
+        "北伐：「打过才知道是不是兄弟。」",
+        "林开撑住了！",
+        "全队获得认可加成，北伐伤害降低20%"
+      ],
+      "battle_impact": "林开获得护盾，全队攻击+10%"
+    },
+    {
+      "id": "youxi_bengkuai_le",
+      "name": "游戏崩了",
+      "category": "chaos",
+      "weight": 3,
+      "effects": {
+        "random_buff_clear": true,
+        "random_debuff_clear": true
+      },
+      "narrative": [
+        "系统提示：服务器波动",
+        "所有增益和减益被清除",
+        "战斗恢复正常"
+      ],
+      "battle_impact": "清空所有buff和debuff"
+    },
+    {
+      "id": "gengduo_haowan_de",
+      "name": "队友说再多好玩的",
+      "category": "neutral",
+      "weight": 6,
+      "effects": {
+        "random_recover": {"chance": 50, "heal": 15}
+      },
+      "narrative": [
+        "队友：「等下，我再想想有什么好玩的」",
+        "然后战斗暂停了",
+        "{{actor}}回血15%"
+      ],
+      "battle_impact": "随机单位回血15%"
+    }
+  ],
+  "situation_triggers": {
+    "round_start": ["qun_lia_hongbao", "mengpin_kaishi_zhangkou", "zhihui_diaoxian", "banye_xiaye", "gaozhan_jiti_shangxian", "zhanshi_kaifan", "jiuge_fagonggao", "yulun_baozha_daigua"],
+    "skill_trigger": ["ganglai_buzhidao", "shaokao_t摊位_kaiye"],
+    "after_damage": ["jietu_faqun_zhuangbi"],
+    "low_hp": ["youxi_bengkuai_le"],
+    "special": ["beifa_renke_zantong"]
+  }
+}

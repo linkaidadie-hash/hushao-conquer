@@ -1,0 +1,231 @@
+{
+  "map_nodes": [
+    {
+      "chapter": 1,
+      "id": "1-1",
+      "type": "battle",
+      "name": "群聊风波",
+      "description": "普通战斗教学",
+      "enemies": [
+        {"id": "tianji_xi", "count": 2},
+        {"id": "tianji_huoren", "count": 1}
+      ],
+      "rewards": {"gold": 100, "exp": 50},
+      "required_level": 1
+    },
+    {
+      "chapter": 1,
+      "id": "1-2",
+      "type": "event",
+      "name": "兄弟先转",
+      "description": "烧烤骗局要开始了...",
+      "event_id": "shaokao_setup",
+      "rewards": {"gold": 50},
+      "choices": [
+        {"text": "信了！转158", "effect": {"gold": -158, "status": "信了"}, "next": "1-3"},
+        {"text": "等等，让我看看", "effect": {"loyalty": 10}, "next": "1-3"},
+        {"text": "我有红共保护", "effect": {"special": "hong_gong_protect"}, "next": "1-3"}
+      ]
+    },
+    {
+      "chapter": 1,
+      "id": "1-3",
+      "type": "battle",
+      "name": "红共登场",
+      "description": "女友查账教学",
+      "enemies": [
+        {"id": "tianji_hanjiangxue", "count": 2},
+        {"id": "tianji_huoren", "count": 1}
+      ],
+      "rewards": {"gold": 200, "exp": 100},
+      "unlock": {"type": "card", "card_id": "hong_gong"}
+    },
+    {
+      "chapter": 1,
+      "id": "1-4",
+      "type": "shop",
+      "name": "烧烤补给店",
+      "description": "要不要来点烧烤？",
+      "shop_items": [
+        {"name": "烤串套餐", "cost": 100, "effect": {"hp_restore": 30}},
+        {"name": "啤酒", "cost": 50, "effect": {"mouth_up": 10}},
+        {"name": "账本", "cost": 200, "effect": {"item": "查账神器"}}
+      ]
+    },
+    {
+      "chapter": 1,
+      "id": "1-5",
+      "type": "rest",
+      "name": "烧烤摊休息",
+      "description": "休息一下，但小心被骗...",
+      "effects": [
+        {"hp_restore": 20},
+        {"chance": 30, "effect": {"gold": -58}, "description": "寒江雪偷偷蹭走58金币"}
+      ]
+    },
+    {
+      "chapter": 1,
+      "id": "1-6",
+      "type": "boss",
+      "name": "Boss：天玑寒江雪",
+      "description": "第一章Boss战",
+      "enemies": [
+        {"id": "tianji_hanjiangxue", "count": 1, "is_boss": true},
+        {"id": "tianji_hanjiangxue", "count": 2},
+        {"id": "tianji_huoren", "count": 1}
+      ],
+      "boss_mechanics": {
+        "phase_50": "召唤烧烤小弟",
+        "rage": "第6回合《全场AA》，全体金币-58"
+      },
+      "rewards": {"gold": 500, "exp": 300},
+      "unlock": {"type": "pool", "pool_id": "shashaoxiaochang"}
+    }
+  ],
+  "chapter_2_nodes": [
+    {
+      "chapter": 2,
+      "id": "2-1",
+      "type": "battle",
+      "name": "饭桌疑云",
+      "description": "饭票系统教学",
+      "enemies": [
+        {"id": "zhan_fengyun", "count": 1},
+        {"id": "zhan_fengyun", "count": 1},
+        {"id": "fanzhuo_hufa", "count": 1}
+      ],
+      "rewards": {"gold": 150, "exp": 80}
+    },
+    {
+      "chapter": 2,
+      "id": "2-2",
+      "type": "event",
+      "name": "蹭饭邀请",
+      "description": "战风云邀请你参加饭局...",
+      "event_id": "chifan_invite",
+      "choices": [
+        {"text": "去！蹭饭最爽了", "effect": {"gold": -80, "meal_tickets": 3}, "next": "2-3"},
+        {"text": "不去，怕被骗", "effect": {"loyalty": 5}, "next": "2-3"},
+        {"text": "叫上红共一起去", "effect": {"special": "hong_gong_chifan"}, "next": "2-3"}
+      ]
+    },
+    {
+      "chapter": 2,
+      "id": "2-3",
+      "type": "battle",
+      "name": "内奸报点",
+      "description": "战菲菲开始行动",
+      "enemies": [
+        {"id": "zhan_feifei", "count": 1},
+        {"id": "zhan_feifei", "count": 2}
+      ],
+      "rewards": {"gold": 180, "exp": 100}
+    },
+    {
+      "chapter": 2,
+      "id": "2-4",
+      "type": "event",
+      "name": "盟频开骂",
+      "description": "群里吵起来了",
+      "event_id": "maofan_kaima",
+      "choices": [
+        {"text": "加入对骂", "effect": {"mouth_up": 20, "loyalty_down": 10}},
+        {"text": "默默吃瓜", "effect": {"exp": 20}},
+        {"text": "劝架", "effect": {"loyalty_up": 5}}
+      ]
+    },
+    {
+      "chapter": 2,
+      "id": "2-5",
+      "type": "boss",
+      "name": "Boss：战风云+战菲菲",
+      "description": "第二章Boss战",
+      "enemies": [
+        {"id": "zhan_fengyun", "count": 1, "is_boss": true},
+        {"id": "zhan_feifei", "count": 1, "is_boss": true},
+        {"id": "fanzhuo_hufa", "count": 1},
+        {"id": "zhan_accountant", "count": 1}
+      ],
+      "boss_mechanics": {
+        "meal_tickets": "每回合生成饭票",
+        "rage": "第7回合《饭桌清算》"
+      },
+      "rewards": {"gold": 600, "exp": 400},
+      "unlock": {"type": "card", "card_id": "lin_lord"},
+      "unlock_pool": "yangzhou_neiluan"
+    }
+  ],
+  "chapter_3_nodes": [
+    {
+      "chapter": 3,
+      "id": "3-1",
+      "type": "event",
+      "name": "权力真空",
+      "description": "盟主位置空出来了...",
+      "event_id": "quanli_xukong",
+      "choices": [
+        {"text": "我要当盟主！", "effect": {"status": "复仇", "atk_up": 15}},
+        {"text": "稳一手再说", "effect": {"def_up": 10}},
+        {"text": "看热闹", "effect": {"exp": 30}}
+      ]
+    },
+    {
+      "chapter": 3,
+      "id": "3-2",
+      "type": "battle",
+      "name": "整合开始",
+      "description": "天玑晴开始整合",
+      "enemies": [
+        {"id": "tianji_qing", "count": 1},
+        {"id": "tianji_hanjiangxue", "count": 3}
+      ],
+      "rewards": {"gold": 250, "exp": 150}
+    },
+    {
+      "chapter": 3,
+      "id": "3-3",
+      "type": "shop",
+      "name": "九歌资源店",
+      "description": "整合期间资源优先供应",
+      "shop_items": [
+        {"name": "整合令", "cost": 300, "effect": {"item": "整合护盾"}},
+        {"name": "公告牌", "cost": 150, "effect": {"enemy_loyalty_down": 10}},
+        {"name": "假账本", "cost": 200, "effect": {"item": "反查账"}}
+      ]
+    },
+    {
+      "chapter": 3,
+      "id": "3-4",
+      "type": "event",
+      "name": "双方抢盟主",
+      "description": "天玑晴和九歌小帅争夺盟主",
+      "event_id": "mengzhu_duizhi",
+      "choices": [
+        {"text": "支持天玑晴", "effect": {"faction": "tianji", "buff": "整合"}},
+        {"text": "支持九歌", "effect": {"faction": "jiuge", "buff": "政治"}},
+        {"text": "谁也不帮", "effect": {"neutral": true}}
+      ]
+    },
+    {
+      "chapter": 3,
+      "id": "3-5",
+      "type": "boss",
+      "name": "Boss：天玑晴",
+      "description": "第三章Boss战",
+      "enemies": [
+        {"id": "tianji_qing", "count": 1, "is_boss": true},
+        {"id": "tianji_hanjiangxue", "count": 1},
+        {"id": "tianji_xi", "count": 1},
+        {"id": "tianji_huoren", "count": 1}
+      ],
+      "boss_mechanics": {
+        "power_system": "每击杀单位获得1层权力",
+        "phase_50": "召唤天玑护卫",
+        "rage": "第8回合整合低忠诚单位"
+      },
+      "rewards": {"gold": 800, "exp": 500},
+      "unlock": {"type": "card", "card_id": "cao_prime"},
+      "unlock_pool": "zheng_fu"
+    }
+  ]
+}

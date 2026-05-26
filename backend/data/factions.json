@@ -1,0 +1,88 @@
+{
+  "factions": {
+    "yangzhou": {
+      "name": "扬州",
+      "color": "#3498db",
+      "description": "主角阵营，高战、复仇、忠诚、爆发",
+      "buff_2": {
+        "type": "atk",
+        "value": 8,
+        "condition": "2_members"
+      },
+      "buff_4": {
+        "type": "复仇触发",
+        "condition": "teammate_death",
+        "effect": "全队获得复仇"
+      }
+    },
+    "zhan": {
+      "name": "战氏",
+      "color": "#e67e22",
+      "description": "骗吃骗喝、偷钱、内鬼、拖回合",
+      "buff_2": {
+        "type": "steal_enhance",
+        "value": 15,
+        "condition": "2_members"
+      },
+      "buff_4": {
+        "type": "饭票生成",
+        "condition": "4_members",
+        "effect": "每回合额外生成1张饭票"
+      }
+    },
+    "tianji": {
+      "name": "天玑",
+      "color": "#9b59b6",
+      "description": "乐子人、整合、混乱、随机事件",
+      "buff_2": {
+        "type": "event_chance",
+        "value": 10,
+        "condition": "2_members"
+      },
+      "buff_4": {
+        "type": "event_heal",
+        "condition": "event_trigger",
+        "effect": "天玑角色回血"
+      }
+    },
+    "beifa": {
+      "name": "北伐",
+      "color": "#e74c3c",
+      "description": "早期敌对，后期兄弟，正面强敌、速度、压迫",
+      "buff_2": {
+        "type": "spd",
+        "value": 15,
+        "duration": 3,
+        "condition": "2_members"
+      },
+      "special_bond": {
+        "lin_kai_beifa": {
+          "name": "宿敌变兄弟",
+          "effect": "全队攻击+10%，林开获得护盾"
+        }
+      }
+    },
+    "jiuge": {
+      "name": "九歌",
+      "color": "#2c3e50",
+      "description": "政治流、整合、召唤、降忠诚",
+      "buff_2": {
+        "type": "debuff_loyalty",
+        "value": 5,
+        "condition": "2_members",
+        "target": "enemy"
+      },
+      "buff_4": {
+        "type": "召唤整合兵",
+        "interval": 2,
+        "effect": "每2回合召唤一个九歌整合兵"
+      }
+    },
+    "neutral": {
+      "name": "中立",
+      "color": "#95a5a6",
+      "description": "无阵营或通用角色",
+      "buff": null
+    }
+  }
+}

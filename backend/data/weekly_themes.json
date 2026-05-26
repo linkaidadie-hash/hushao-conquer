@@ -1,0 +1,154 @@
+{
+  "weekly_themes": [
+    {
+      "id": "shaokao_crisis",
+      "name": "烧烤危机",
+      "description": "天玑寒江雪的烧烤摊又开张了，这次他带了新帮手。",
+      "week_range": [1, 7],
+      "effects": [
+        {"type": "enemy_steal_rate", "value": 20, "target": "all"},
+        {"type": "event_chance", "value": 100, "target": "烧烤摊开业"},
+        {"type": "lin_kai_trick_rate", "value": 30, "target": "lin_kai"}
+      ],
+      "bonus_rewards": [
+        {"item": "烧烤黑料", "chance": 30}
+      ],
+      "special_enemies": ["tianji_hanjiangxue"],
+      "event_weights": {
+        "shaokao_kaiye": 3.0,
+        "xinjiaoshi": 1.5
+      },
+      "narrative_prompts": [
+        "天玑寒江雪在群里发了一条消息：「兄弟们，烧烤摊开业了！」",
+        "林开：「转账备注什么？」寒江雪：「备注158」",
+        "群里突然安静了，原来是烧烤摊的账单到了。"
+      ]
+    },
+    {
+      "id": "fanzhuo_fengyun",
+      "name": "饭桌风云",
+      "description": "战氏家族全员出动，饭票系统全面激活。",
+      "week_range": [8, 14],
+      "effects": [
+        {"type": "zhan_buff", "value": 50, "target": "zhan_faction"},
+        {"type": "meal_ticket_generate", "value": 2, "target": "zhan_faction"},
+        {"type": "fish_rate", "value": 30, "target": "zhan_fengyun"}
+      ],
+      "bonus_rewards": [
+        {"item": "蹭饭黑料", "chance": 40},
+        {"item": "饭票", "count": 3, "chance": 100}
+      ],
+      "special_enemies": ["zhan_fengyun", "zhan_feifei"],
+      "event_weights": {
+        "zhanshi_kaifan": 3.0,
+        "fanzhuo_qisong": 2.0
+      },
+      "narrative_prompts": [
+        "战风云：「今天有人请客吗？」全体沉默。",
+        "饭桌护法：「这桌菜我先占了，谁也别动。」",
+        "战菲菲截图发群：「坐标已更新，敌方正在移动。」"
+      ]
+    },
+    {
+      "id": "zhenghe_fengbao",
+      "name": "整合风暴",
+      "description": "九歌皮神发布整合公告，忠诚系统动荡不安。",
+      "week_range": [15, 21],
+      "effects": [
+        {"type": "debuff_loyalty", "value": 50, "target": "enemy"},
+        {"type": "integrate_chance", "value": 30, "target": "jiuge"},
+        {"type": "check_account_effect", "value": 20, "target": "hong_gong"}
+      ],
+      "bonus_rewards": [
+        {"item": "整合黑料", "chance": 35},
+        {"item": "金币", "count": 100, "chance": 50}
+      ],
+      "special_enemies": ["jiuge_pishen", "jiuge_xiaoshuai"],
+      "event_weights": {
+        "jiuge_fagonggao": 3.0,
+        "tongmeng_zhenghe": 2.0
+      },
+      "narrative_prompts": [
+        "九歌皮神：「同盟整合是正常的流程，大家不要慌。」",
+        "群里突然出现一条公告：「请各位成员阅读并确认。」",
+        "九歌小帅：「我刚来，不知道有这个通知啊。」
+      ]
+    },
+    {
+      "id": "suxidi_bian_dixiong",
+      "name": "宿敌变兄弟",
+      "description": "北伐三兄弟上线，考验扬州高战的时刻到了。",
+      "week_range": [22, 28],
+      "effects": [
+        {"type": "beifa_spd", "value": 20, "target": "beifa"},
+        {"type": "first_rounds_dmg", "value": 15, "target": "beifa"},
+        {"type": "lin_kai_survive_trigger", "value": true, "target": "special_event"}
+      ],
+      "bonus_rewards": [
+        {"item": "北伐认可徽章", "chance": 20},
+        {"item": "声望", "count": 50, "chance": 60}
+      ],
+      "special_enemies": ["beifa", "captain", "nan_guimi"],
+      "event_weights": {
+        "beifa_renke": 2.5,
+        "chuan_shu_fengyun": 1.5
+      },
+      "narrative_prompts": [
+        "北伐：「打过才知道是不是兄弟。」",
+        "船长：「上船，开冲！今天必须拿下！」",
+        "林开：「撑住！只要撑到第5回合...」"
+      ]
+    },
+    {
+      "id": "ludui_dongyuan",
+      "name": "律动动员",
+      "description": "全服战斗热情高涨，伤害和事件概率全面提升。",
+      "week_range": [29, 35],
+      "effects": [
+        {"type": "all_dmg", "value": 15, "target": "all"},
+        {"type": "event_chance_all", "value": 20, "target": "all"},
+        {"type": "mouth_rate", "value": 25, "target": "all"}
+      ],
+      "bonus_rewards": [
+        {"item": "战斗狂热徽章", "chance": 30},
+        {"item": "金币", "count": 150, "chance": 70}
+      ],
+      "special_enemies": ["beifa", "tianji_qing"],
+      "event_weights": {
+        "yulun_baozha": 2.0,
+        "gaozhan_jiti_shangxian": 2.0
+      },
+      "narrative_prompts": [
+        "群里突然热闹起来：「今天打谁？」",
+        "指挥发了一条语音：「所有人上线，冲！」",
+        "世界频道：「扬州和北伐要打起来了！」
+      ]
+    },
+    {
+      "id": "jianghu_fengyun",
+      "name": "江湖风云",
+      "description": "乱世出英雄，各种随机事件频发，没人知道下一秒会发生什么。",
+      "week_range": [36, 42],
+      "effects": [
+        {"type": "random_event_chance", "value": 35, "target": "all"},
+        {"type": "tianji_char_chance", "value": 40, "target": "event"},
+        {"type": "any_outcome", "value": true, "target": "system"}
+      ],
+      "bonus_rewards": [
+        {"item": "江湖人士徽章", "chance": 40},
+        {"item": "随机角色", "chance": 25}
+      ],
+      "special_enemies": ["tianji_xi", "xiao_luo_ke", "shen_ji"],
+      "event_weights": {
+        "banye_xiaye": 2.5,
+        "zhihui_diaoxian": 2.0,
+        "jietu_faqun": 1.5
+      },
+      "narrative_prompts": [
+        "群里突然安静了——有人正在打字。",
+        "天玑息：「我是谁？我在哪边？」",
+        "小洛克：「我点错了，但我不认。」"
+      ]
+    }
+  ]
+}

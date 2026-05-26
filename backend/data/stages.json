@@ -1,0 +1,308 @@
+{
+  "chapters": [
+    {
+      "id": 1,
+      "name": "烧烤骗局",
+      "description": "教学关卡：金钱、信了、破防、查账",
+      "boss": "tianji_hanjiangxue",
+      "unlock_pool": "烧烤卡池",
+      "stages": [
+        {
+          "id": "1-1",
+          "name": "群聊风波",
+          "description": "普通战斗教学",
+          "enemy_team": [
+            {"id": "tianji_xi", "level": 1, "position": 0},
+            {"id": "tianji_xi", "level": 1, "position": 1},
+            {"id": "tianji_huoren", "level": 1, "position": 2}
+          ],
+          "initial_gold": 100,
+          "rewards": {
+            "gold": 100,
+            "exp": 50
+          },
+          "first_clear_reward": 200
+        },
+        {
+          "id": "1-2",
+          "name": "兄弟先转",
+          "description": "信了状态教学",
+          "enemy_team": [
+            {"id": "tianji_hanjiangxue", "level": 1, "position": 0},
+            {"id": "tianji_hanjiangxue", "level": 1, "position": 1},
+            {"id": "tianji_xi", "level": 1, "position": 2}
+          ],
+          "initial_gold": 120,
+          "rewards": {
+            "gold": 150,
+            "exp": 80
+          },
+          "first_clear_reward": 250
+        },
+        {
+          "id": "1-3",
+          "name": "红共登场",
+          "description": "女友查账教学",
+          "enemy_team": [
+            {"id": "tianji_hanjiangxue", "level": 2, "position": 0},
+            {"id": "tianji_hanjiangxue", "level": 1, "position": 1},
+            {"id": "tianji_huoren", "level": 2, "position": 2}
+          ],
+          "initial_gold": 130,
+          "rewards": {
+            "gold": 200,
+            "exp": 100
+          },
+          "first_clear_reward": 300,
+          "unlock": {
+            "type": "card",
+            "card_id": "hong_gong"
+          }
+        },
+        {
+          "id": "1-4",
+          "name": "烧烤摊埋伏",
+          "description": "偷钱、破防教学",
+          "enemy_team": [
+            {"id": "tianji_hanjiangxue", "level": 3, "position": 0},
+            {"id": "tianji_hanjiangxue", "level": 2, "position": 1},
+            {"id": "tianji_hanjiangxue", "level": 2, "position": 2},
+            {"id": "tianji_huoren", "level": 2, "position": 3}
+          ],
+          "initial_gold": 140,
+          "rewards": {
+            "gold": 250,
+            "exp": 120
+          },
+          "first_clear_reward": 350
+        },
+        {
+          "id": "1-5",
+          "name": "Boss：天玑寒江雪",
+          "description": "第一章Boss战",
+          "is_boss": true,
+          "enemy_team": [
+            {"id": "tianji_hanjiangxue", "level": 5, "position": 0, "is_boss": true},
+            {"id": "tianji_hanjiangxue", "level": 3, "position": 1},
+            {"id": "tianji_hanjiangxue", "level": 3, "position": 2},
+            {"id": "tianji_huoren", "level": 3, "position": 3}
+          ],
+          "initial_gold": 150,
+          "boss_mechanics": {
+            "mechanic_1": "每回合随机1人进入信了",
+            "mechanic_2": "血量低于50%后随机事件概率翻倍",
+            "rage_skill": "第6回合发动《全场AA》，全体金币-58"
+          },
+          "rewards": {
+            "gold": 500,
+            "exp": 300
+          },
+          "first_clear_reward": 800,
+          "unlock_pool": "烧烤卡池"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "扬州内乱",
+      "description": "教学关卡：忠诚、报点、摸鱼、内奸",
+      "boss": "zhan_fengyun",
+      "unlock_pool": "扬州内乱卡池",
+      "stages": [
+        {
+          "id": "2-1",
+          "name": "饭桌疑云",
+          "description": "饭票、偷资源教学",
+          "enemy_team": [
+            {"id": "zhan_fengyun", "level": 3, "position": 0},
+            {"id": "zhan_fengyun", "level": 2, "position": 1},
+            {"id": "fanzhuo_hufa", "level": 2, "position": 2}
+          ],
+          "initial_gold": 100,
+          "rewards": {
+            "gold": 150,
+            "exp": 80
+          },
+          "first_clear_reward": 300
+        },
+        {
+          "id": "2-2",
+          "name": "内奸报点",
+          "description": "被报点、怀疑教学",
+          "enemy_team": [
+            {"id": "zhan_feifei", "level": 4, "position": 0},
+            {"id": "zhan_feifei", "level": 3, "position": 1},
+            {"id": "zhan_fengyun", "level": 3, "position": 2}
+          ],
+          "initial_gold": 110,
+          "rewards": {
+            "gold": 180,
+            "exp": 100
+          },
+          "first_clear_reward": 350
+        },
+        {
+          "id": "2-3",
+          "name": "盟频开骂",
+          "description": "嘴臭、舆论爆炸教学",
+          "enemy_team": [
+            {"id": "tianji_huoren", "level": 4, "position": 0},
+            {"id": "tianji_huoren", "level": 4, "position": 1},
+            {"id": "tianji_huoren", "level": 3, "position": 2},
+            {"id": "tianji_xi", "level": 4, "position": 3}
+          ],
+          "initial_gold": 100,
+          "rewards": {
+            "gold": 200,
+            "exp": 120
+          },
+          "first_clear_reward": 400
+        },
+        {
+          "id": "2-4",
+          "name": "战风云摸鱼",
+          "description": "摸鱼层数、查账反制",
+          "enemy_team": [
+            {"id": "zhan_fengyun", "level": 5, "position": 0},
+            {"id": "fanzhuo_hufa", "level": 4, "position": 1},
+            {"id": "zhan_accountant", "level": 4, "position": 2},
+            {"id": "zhan_feifei", "level": 4, "position": 3}
+          ],
+          "initial_gold": 120,
+          "rewards": {
+            "gold": 250,
+            "exp": 150
+          },
+          "first_clear_reward": 450
+        },
+        {
+          "id": "2-5",
+          "name": "Boss：战风云+战菲菲",
+          "description": "第二章Boss战",
+          "is_boss": true,
+          "enemy_team": [
+            {"id": "zhan_fengyun", "level": 6, "position": 0, "is_boss": true},
+            {"id": "zhan_feifei", "level": 6, "position": 1, "is_boss": true},
+            {"id": "fanzhuo_hufa", "level": 5, "position": 2},
+            {"id": "zhan_accountant", "level": 5, "position": 3}
+          ],
+          "initial_gold": 130,
+          "boss_mechanics": {
+            "mechanic_1": "每回合生成1张饭票",
+            "mechanic_2": "战风云偷钱时额外获得饭票",
+            "rage_skill": "第7回合发动《饭桌清算》，每张饭票造成80点全体伤害"
+          },
+          "rewards": {
+            "gold": 600,
+            "exp": 400
+          },
+          "first_clear_reward": 1000,
+          "unlock_cards": ["lin_lord"],
+          "unlock_pool": "扬州内乱卡池"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "盟主之争",
+      "description": "教学关卡：整合、权力、不粘锅、资源官",
+      "boss": "tianji_qing",
+      "unlock_pool": "整合卡池",
+      "stages": [
+        {
+          "id": "3-1",
+          "name": "权力真空",
+          "description": "忠诚低会出事",
+          "enemy_team": [
+            {"id": "tianji_xi", "level": 5, "position": 0},
+            {"id": "tianji_xi", "level": 5, "position": 1},
+            {"id": "tianji_xi", "level": 4, "position": 2},
+            {"id": "tianji_huoren", "level": 5, "position": 3}
+          ],
+          "initial_gold": 100,
+          "rewards": {
+            "gold": 200,
+            "exp": 120
+          },
+          "first_clear_reward": 400
+        },
+        {
+          "id": "3-2",
+          "name": "整合开始",
+          "description": "权力层数教学",
+          "enemy_team": [
+            {"id": "tianji_qing", "level": 6, "position": 0},
+            {"id": "tianji_hanjiangxue", "level": 5, "position": 1},
+            {"id": "tianji_hanjiangxue", "level": 5, "position": 2},
+            {"id": "tianji_huoren", "level": 4, "position": 3}
+          ],
+          "initial_gold": 110,
+          "rewards": {
+            "gold": 250,
+            "exp": 150
+          },
+          "first_clear_reward": 500
+        },
+        {
+          "id": "3-3",
+          "name": "九歌插手",
+          "description": "资源官要优先杀",
+          "enemy_team": [
+            {"id": "jiuge_wenshu", "level": 5, "position": 0},
+            {"id": "jiuge_ziyuan", "level": 5, "position": 1},
+            {"id": "jiuge_pishen", "level": 4, "position": 2},
+            {"id": "jiuge_pishen", "level": 4, "position": 3}
+          ],
+          "initial_gold": 120,
+          "rewards": {
+            "gold": 300,
+            "exp": 180
+          },
+          "first_clear_reward": 600
+        },
+        {
+          "id": "3-4",
+          "name": "双方抢盟主",
+          "description": "不粘锅、随机事件",
+          "enemy_team": [
+            {"id": "tianji_qing", "level": 7, "position": 0},
+            {"id": "jiuge_xiaoshuai", "level": 6, "position": 1},
+            {"id": "tianji_xi", "level": 5, "position": 2},
+            {"id": "jiuge_wenshu", "level": 5, "position": 3}
+          ],
+          "initial_gold": 130,
+          "rewards": {
+            "gold": 350,
+            "exp": 200
+          },
+          "first_clear_reward": 700
+        },
+        {
+          "id": "3-5",
+          "name": "Boss：天玑晴",
+          "description": "第三章Boss战",
+          "is_boss": true,
+          "enemy_team": [
+            {"id": "tianji_qing", "level": 8, "position": 0, "is_boss": true},
+            {"id": "tianji_hanjiangxue", "level": 6, "position": 1},
+            {"id": "tianji_xi", "level": 5, "position": 2},
+            {"id": "tianji_huoren", "level": 5, "position": 3}
+          ],
+          "initial_gold": 140,
+          "boss_mechanics": {
+            "mechanic_1": "每2回合召唤天玑护卫",
+            "mechanic_2": "血量70%召唤九歌资源官，血量40%全体忠诚-20",
+            "rage_skill": "第8回合将忠诚低于30的单位临时整合"
+          },
+          "rewards": {
+            "gold": 800,
+            "exp": 500
+          },
+          "first_clear_reward": 1500,
+          "unlock_cards": ["cao_prime"],
+          "unlock_pool": "整合卡池"
+        }
+      ]
+    }
+  ]
+}

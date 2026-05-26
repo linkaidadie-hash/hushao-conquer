@@ -1,0 +1,256 @@
+{
+  "events": [
+    {
+      "id": "shaokao_setup",
+      "name": "烧烤骗局",
+      "title": "兄弟，先转158",
+      "scene_type": "shaokao",
+      "faction": "tianji",
+      "short_text": "寒江雪：「兄弟，烧烤摊开业了，先转158，我请客！」",
+      "choices": [
+        {
+          "text": "好的！马上转！",
+          "result": "林开：「转了！」寒江雪：「收到，烧烤摊开张！」红共：「你又信了？」",
+          "effect": {"gold": -158, "status": "信了"},
+          "humor": "经典被骗场景"
+        },
+        {
+          "text": "等等，让我查查",
+          "result": "红共出手：「等等，这钱不能转！」寒江雪：「不是，你谁啊？」",
+          "effect": {"gold": 0, "status": "查账保护"},
+          "humor": "女友查账救场"
+        },
+        {
+          "text": "先看看再说",
+          "result": "林开：「我先观望一下...」寒江雪：「行吧，兄弟你先看着」",
+          "effect": {"loyalty": 5},
+          "humor": "谨慎林开"
+        }
+      ]
+    },
+    {
+      "id": "chifan_invite",
+      "name": "蹭饭邀请",
+      "title": "饭局开席了！",
+      "scene_type": "fanzhuo",
+      "faction": "zhan",
+      "short_text": "战风云：「饭局开席了！来不来？饭桌护法已经占好座了！」",
+      "choices": [
+        {
+          "text": "去！蹭饭最爽了",
+          "result": "战风云：「来了来了，座位给你留着！」饭桌护法：「这个位置是战风云的，别坐！」",
+          "effect": {"gold": -80, "meal_tickets": 3},
+          "humor": "蹭饭失败反被占座"
+        },
+        {
+          "text": "不去，怕被骗",
+          "result": "战风云：「不来拉倒，我一个人吃！」然后默默把菜打包带走...",
+          "effect": {"loyalty": 5},
+          "humor": "战氏蹭饭本性"
+        },
+        {
+          "text": "叫上红共一起去",
+          "result": "红共：「行，我看看这饭局有什么猫腻」战氏全员紧张...",
+          "effect": {"special": "hong_gong_chifan"},
+          "humor": "红共威慑"
+        }
+      ]
+    },
+    {
+      "id": "maofan_kaima",
+      "name": "盟频开骂",
+      "title": "打起来打起来！",
+      "scene_type": "yangzhou_mengpin",
+      "faction": "yangzhou",
+      "short_text": "天玑拱火人：「打起来打起来！盟频好热闹！」",
+      "choices": [
+        {
+          "text": "加入对骂",
+          "result": "林开：「你们这些人！」嘴臭值飙升，战斗热情高涨！",
+          "effect": {"mouth_up": 20, "atk_up": 10},
+          "humor": "嘴臭输出"
+        },
+        {
+          "text": "默默吃瓜",
+          "result": "小洛克：「发生什么了？我看不懂」默默吃瓜回经验",
+          "effect": {"exp": 30},
+          "humor": "迷惑小洛克"
+        },
+        {
+          "text": "劝架",
+          "result": "林盟主：「别吵了，听我集火！」成功平息争端",
+          "effect": {"loyalty_up": 10, "def_up": 5},
+          "humor": "指挥官控场"
+        }
+      ]
+    },
+    {
+      "id": "quanli_xukong",
+      "name": "权力真空",
+      "title": "盟主位置空出来了",
+      "scene_type": "zhoufu",
+      "faction": "jiuge",
+      "short_text": "群里：「盟主下野了，位置空出来了！」",
+      "choices": [
+        {
+          "text": "我要当盟主！",
+          "result": "林开：「这盟主我来当！」获得复仇状态，攻击力+15%",
+          "effect": {"status": "复仇", "atk_up": 15},
+          "humor": "热血林开"
+        },
+        {
+          "text": "稳一手再说",
+          "result": "曹丞相：「主公别急，这波能算」获得防御加成",
+          "effect": {"def_up": 10},
+          "humor": "老狐狸稳重"
+        },
+        {
+          "text": "看热闹",
+          "result": "天玑息：「我是谁？我在哪边？」选择吃瓜",
+          "effect": {"exp": 30},
+          "humor": "天玑息迷惑"
+        }
+      ]
+    },
+    {
+      "id": "mengzhu_duizhi",
+      "name": "盟主对峙",
+      "title": "天玑晴 vs 九歌小帅",
+      "scene_type": "jiuge_meeting",
+      "faction": "jiuge",
+      "short_text": "天玑晴：「盟主位置，我来坐。」九歌小帅：「我刚来，不知道啊~」",
+      "choices": [
+        {
+          "text": "支持天玑晴",
+          "result": "天玑晴：「好，你是我的人了」整合开始...",
+          "effect": {"faction": "tianji", "buff": "整合"},
+          "humor": "整合进行中"
+        },
+        {
+          "text": "支持九歌",
+          "result": "九歌小帅：「谢谢，但这个锅我不背」",
+          "effect": {"faction": "jiuge", "buff": "政治"},
+          "humor": "不粘锅甩锅"
+        },
+        {
+          "text": "谁也不帮",
+          "result": "九歌皮神：「请全体成员阅读通知」你们俩都要整合",
+          "effect": {"neutral": true},
+          "humor": "九歌渔翁得利"
+        }
+      ]
+    },
+    {
+      "id": "hongbao_fafang",
+      "name": "红包发放",
+      "title": "群里发红包啦！",
+      "scene_type": "group_chat",
+      "faction": "yangzhou",
+      "short_text": "系统：「群里有人发红包了！」",
+      "choices": [
+        {
+          "text": "第一个抢！",
+          "result": "战风云：「我最快！」抢到200金币，其他人：？？？",
+          "effect": {"gold": 200},
+          "humor": "蹭饭达人抢红包"
+        },
+        {
+          "text": "等一下再说",
+          "result": "红包已被抢完，但你保住了尊严",
+          "effect": {"loyalty": 5},
+          "humor": "错过红包"
+        },
+        {
+          "text": "让给别人",
+          "result": "红共：「你拿了也没用，给我吧」你：？？？",
+          "effect": {"special": "hong_gong_claim"},
+          "humor": "女友管钱"
+        }
+      ]
+    },
+    {
+      "id": "banye_xiaye",
+      "name": "半夜下野",
+      "title": "有人悄悄下野了",
+      "scene_type": "group_chat",
+      "faction": "yangzhou",
+      "short_text": "B林：「我先下野了，你们聊」然后消失在群里...",
+      "choices": [
+        {
+          "text": "拦住他！",
+          "result": "林盟主：「别跑！战斗还没结束！」但已经来不及了",
+          "effect": {"loyalty_down": 10},
+          "humor": "战术下野"
+        },
+        {
+          "text": "算了不管了",
+          "result": "战菲菲：「坐标已更新，敌方知道了」B林：？？？",
+          "effect": {"status": "被报点"},
+          "humor": "内鬼报点"
+        },
+        {
+          "text": "我也下野",
+          "result": "小洛克：「我也下野...等等我点错了」",
+          "effect": {"special": "xiaoluoke_error"},
+          "humor": "点错下野"
+        }
+      ]
+    },
+    {
+      "id": "jiuge_gonggao",
+      "name": "九歌公告",
+      "title": "请全体成员阅读通知",
+      "scene_type": "jiuge_meeting",
+      "faction": "jiuge",
+      "short_text": "九歌皮神：「重要通知，请全体成员阅读并确认。」",
+      "choices": [
+        {
+          "text": "认真阅读",
+          "result": "九歌小帅：「我刚来，不知道有这个通知」九歌皮神：「你不是刚来，是刚知道」",
+          "effect": {"loyalty_down": 5},
+          "humor": "通知覆盖"
+        },
+        {
+          "text": "跳过不看",
+          "result": "九歌文书：「请仔细阅读公告内容」你：「已阅」",
+          "effect": {"loyalty_down": 10},
+          "humor": "公告警告"
+        },
+        {
+          "text": "质疑一下",
+          "result": "曹丞相：「这个流程合法吗？」九歌皮神：「流程很合理」",
+          "effect": {"special": "cao_prime_quesion"},
+          "humor": "老狐狸质疑"
+        }
+      ]
+    },
+    {
+      "id": "beifa_xinyu",
+      "name": "北伐信使",
+      "title": "北伐三兄弟上线",
+      "scene_type": "beifa_front",
+      "faction": "beifa",
+      "short_text": "北伐：「打过才知道是不是兄弟。林开，准备好了吗？」",
+      "choices": [
+        {
+          "text": "准备好了！",
+          "result": "船长：「上船，开冲！」男闺蜜：「先上麦，我来指挥！」",
+          "effect": {"status": "战意", "spd_up": 10},
+          "humor": "北伐三兄弟冲锋"
+        },
+        {
+          "text": "等等，让我摇人",
+          "result": "林开：「红共！情军！上线！」北伐：「来吧，让我看看」",
+          "effect": {"special": "call_backup"},
+          "humor": "摇人迎战"
+        },
+        {
+          "text": "认输行不行",
+          "result": "北伐：「不行，打过才知道」战斗强制开始...",
+          "effect": {"force_battle": true},
+          "humor": "强制对战"
+        }
+      ]
+    }
+  ]
+}
